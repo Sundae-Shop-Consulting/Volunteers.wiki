@@ -57,11 +57,11 @@ Activities are the jobs that volunteers interact with once they've been accepted
 
 For activities with flexible timing, volunteers can be directly assigned to the activity. For our Administrative Assistant example, we'd have a volunteer activity for the position. The name of the activity might be similar to the name of the position. In this case, we'll call the activity Data Entry for clarity. Data Entry (the activity) is the job we're asking Mia (the volunteer) to complete as as Administrative Assistant (the position). Volunteers are connected to activities via Volunteer Activity Assignments.
 
-![Screenshot of Volunteer Activity with Volunteer Activity Assignments related list]()
+![Screenshot of Volunteer Activity with Volunteer Activity Assignments related list](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/volunteer_activity_with_assignments.png)
 
 Volunteers are connected to positions via Volunteer Position Assignments.
 
-![Screenshot of Contact page with Volunteer Position Assignments and Volunteer Activity Assignments related lists](docs/images/contact_with_assignments.png)
+![Screenshot of Contact page with Volunteer Position Assignments and Volunteer Activity Assignments related lists](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/contact_with_assignments.png)
 
 ## Entity Relationships
 
