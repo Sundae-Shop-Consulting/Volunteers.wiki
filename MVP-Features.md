@@ -1,8 +1,6 @@
 # Features
 
-The following features are under consideration for the MVP release.
-
-## List
+The following features are under consideration for the MVP release:
 
 * [Rollup Calculations](#rollup-calculations)
 * [Volunteer Assignment](#volunteer-assignment)
