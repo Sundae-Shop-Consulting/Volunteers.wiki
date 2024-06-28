@@ -54,7 +54,7 @@ The following features are under consideration for the MVP release:
 As a volunteer manager, I can find volunteers who match the qualifications and availability I need to fill open shifts or activities.
 
 ### V4S Find Volunteers 
-![Screenshot of V4S Find Volunteers page](images/v4s_find_volunteers.png)
+![Screenshot of V4S Find Volunteers page](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_find_volunteers.png)
 
 ## Shift Calendar
 
@@ -62,7 +62,7 @@ As a volunteer manager, I can see a calendar representation of all volunteer eve
 
 ### V4S Shift Calendar 
 Uses [FullCalendar](https://fullcalendar.io/)
-![Screenshot of V4S shift calendar](images/v4s_shift_calendar.png)
+![Screenshot of V4S shift calendar](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_shift_calendar.png)
 
 ## Volunteer Reports & Dashboards
 
@@ -102,11 +102,11 @@ Uses [FullCalendar](https://fullcalendar.io/)
 * **Volunteers with any Volunteer Status** - All volunteers with status set to any value.     
 
 ### V4S Volunteers Dashboard
-![V4S Volunteers Dashboard](images/v4s_dashboard.png)
+![V4S Volunteers Dashboard](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_dashboard.png)
 
 ## Volunteer Roster
 V4S Volunteer Roster
-![V4S Volunteer Roster Report](images/v4s_roster_report.png)
+![V4S Volunteer Roster Report](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_roster_report.png)
 
 ## Mass Email Volunteers
 As a volunteer manager, I can quickly email a list of volunteers. 
@@ -120,22 +120,22 @@ This may be volunteers for a given position. Example: "We're looking for trained
 These may be recurring messages that make sense as a template, but many of them will be ad hoc. For MVP, having a way to send ad hoc messages quickly is more important than having nicely formatted templated messages.
 
 ### V4S Mass Email Volunteers page
-![V4S Mass Email Volunteers page](images/v4s_mass_email_volunteers.png)
+![V4S Mass Email Volunteers page](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_mass_email_volunteers.png)
 
 ## Volunteer Recurrence
 As a volunteer manager, I need a way to assign recurring volunteers to an ongoing series of shifts. Example: "Carol Smith walks dogs every Tuesday at 3 p.m."
 
 ### V4S Volunteer Recurrence Schedule 
-![V4S Volunteer Recurrence page](images/v4s_volunteer_recurrence.png)
+![V4S Volunteer Recurrence page](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_volunteer_recurrence.png)
 
 ## Shift Recurrence
 As a volunteer manager, I need a way to set up recurring shifts. Example: "I need 3-5 people to walk dogs at 3 p.m. every Tuesday."
 
 ### V4S Job Recurrence
-![V4S Job Recurrence Schedule page](images/v4s_job_recurrence_schedule.png)
+![V4S Job Recurrence Schedule page](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/v4s_job_recurrence_schedule.png)
 ![Schedule Start](images/schedule_start.png)
 
 ### PMM Service Schedule
-![PMM Service Schedule screenshot](images/pmm_service_schedule.png)
+![PMM Service Schedule screenshot](/Sundae-Shop-Consulting/Volunteers/blob/main/docs/images/pmm_service_schedule.png)
 
 This is a much nicer way of accomplishing the same goal. Use this as a starting point.
