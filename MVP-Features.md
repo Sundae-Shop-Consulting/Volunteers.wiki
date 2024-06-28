@@ -1,5 +1,7 @@
 # Features
 
+This page includes an overview of V4S features for reference as well as a high-level description of how those features might be replaced. While we want to solve the same problems that V4S solved, we may do so in entirely different ways to improve functionality and user experience. Anything in this repository should be considered an early draft that will evolve over time. Features included in the volunteer portal of V4S or any significant enhancements are out of scope until the MVP goal is complete. 
+
 The following features are under consideration for the MVP release:
 
 * [Rollup Calculations](#rollup-calculations)
